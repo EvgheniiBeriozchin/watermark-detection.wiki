@@ -5,7 +5,7 @@ Long-term plans from the current point of view:
  - Try out classical CV algorithms
 
 Concrete next steps:
- - 1
- - 2
- - 3
- - 4
+ - Check out the paper/model above.
+ - Contact the original authors.
+ - Look for other papers.
+ - Collect as much data sources as possible to extract in the next iteration.
