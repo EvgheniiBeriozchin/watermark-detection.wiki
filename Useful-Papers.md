@@ -1,7 +1,11 @@
 Here are some links to relevant papers:
+Watermark recognition:
  - https://jdmdh.episciences.org/6570/pdf
  Description: 
 
  - https://arxiv.org/pdf/1908.10254.pdf
  Description:
 
+Finger print recognition: 
+- https://www.researchgate.net/publication/220927699_An_efficient_algorithm_for_fingerprint_matching
+ Description:
