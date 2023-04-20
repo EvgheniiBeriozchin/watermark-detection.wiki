@@ -10,3 +10,6 @@ Watermark recognition:
 Finger print recognition: 
 - https://www.researchgate.net/publication/220927699_An_efficient_algorithm_for_fingerprint_matching
  Description:
+
+- https://www.sciencedirect.com/science/article/pii/S0045790621003554
+ Description:
