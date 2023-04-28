@@ -1,5 +1,7 @@
 | Title | Link | Description |
 | ------------- |  ------------- | -------------------------- |
+| GGD-GAN: Gradient-Guided dual-Branch adversarial networks for relic
+sketch generation | - | Two GANs, one computes the gradient of the image, another one - generates the sketch and uses the gradient image for the final output |
 | A Neural Representation of Sketch Drawings | [Link](https://arxiv.org/pdf/1704.03477.pdf) | RNN based sketch drawing (cats, pigs) generation from human-made sketches |
 | A relic sketch extraction framework based on detail-aware hierarchical deep network | [Link](https://arxiv.org/ftp/arxiv/papers/2101/2101.06616.pdf ) |  BDCN? model for coarse sketch extraction, edge detection and MSU-Net? for refinement, blur removal, fixing possible tears in the picture. Applied on ancient relic drawings. |
 |Photo-to-Sketch Transformation in a Complex Background | [Link](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7932876 ) | Classical CV. Saliency detection for large objects, then Gabor Filter and Sobel Edge Detection. Used with photos (with relatively clear backgrounds, like sky). Maybe relevant for preprocessing. |
