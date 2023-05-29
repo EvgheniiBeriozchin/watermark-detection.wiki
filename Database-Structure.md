@@ -24,13 +24,21 @@ Table: BoundingBox
 
 Table: Image
 * id: id - primary key
-* bounding_box_id: id - foreign key to BoundingBox
+* bounding_box_id: id - foreign key to BoundingBox - unique
 * path: string - unique
+
+Table: Contour/Prediction/Encoding? (not sure about the name here)
+* id: id - primary key
+* image_id: id - foreign key to Image
+* path: string - unique
+* model_version: string (model we used to generate this)
 
 We need:
 1. A short script to create the 3 tables
 2. db_utils.py file that has:
-    1. function insert_annotations_into_db(annotations: Annotation), which takes as a parameter the annotions already parsed via parse_raw_annotations (i.e. the Annotation class).
+    1. function insert_annotations_to_db(annotations: Annotation), which takes as a parameter the annotions already parsed via parse_raw_annotations (i.e. the Annotation class).
     2. function query_images(label: Optional[Label], flags: List[Flag]), which queries all images with either a label set or some flags or both.
+    3. insert_encoding?_to_db(image_id: int, path: str, model_version: str) - insert a new prediction into the db
+
 
  
